@@ -1,0 +1,10 @@
+@Metadata.layer: #CUSTOMER
+annotate entity Z06_C_EMPLOYEEQUERY_PARAMETERS
+    with parameters
+    @EndUserText.label: 'Currency Conversion Date'
+        p_date 
+{
+   @EndUserText.label: 'Department Assistant'
+   AssistantName;
+    
+}
